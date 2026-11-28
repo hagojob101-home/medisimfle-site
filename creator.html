@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>의사·약사 크리에이터 지원 | 메디심플</title>
+<meta name="description" content="진료실의 설명을 채널로. 기획·촬영·편집부터 브랜드 협업까지 함께합니다.">
+<meta property="og:title" content="의사·약사 크리에이터 지원 | 메디심플">
+<meta property="og:description" content="진료실의 설명을 채널로. 기획·촬영·편집부터 브랜드 협업까지 함께합니다.">
+<meta property="og:image" content="/assets/hero1.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0;background:#FFFFFF;color:#141414;font-family:'Pretendard',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#141414}a:hover{color:#000000}
+.en{font-family:'Pretendard',system-ui,sans-serif}
+.fld{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #D6D3CF;border-radius:12px;color:#141414;font:inherit;font-size:16px;padding:14px 16px;min-height:52px}
+.fld::placeholder{color:#7A7570}
+.track{display:flex;width:max-content}
+@keyframes left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.track:hover{animation-play-state:paused}
+.goL{animation:left 38s linear infinite}.goR{animation:right 42s linear infinite}
+.tag{margin-right:12px;font-size:20px;font-weight:500;padding:14px 26px;border-radius:999px;border:1px solid #E4E0DB;background:#FFFFFF;white-space:nowrap}
+@supports (animation-timeline: view()){
+@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+}
+
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#93C5FD,#2563EB);z-index:60;pointer-events:none}
+@keyframes prog{to{transform:scaleX(1)}}
+@supports (animation-timeline: scroll()){.progress{animation:prog linear both;animation-timeline:scroll(root)}}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.in1{animation:up .9s .15s both cubic-bezier(.2,.7,.2,1)}
+.in2{animation:up .9s .4s both cubic-bezier(.2,.7,.2,1)}
+.in3{animation:up .9s .65s both cubic-bezier(.2,.7,.2,1)}
+.lift{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,background-color .3s}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(37,99,235,0.18)}
+.mag{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.mag:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(37,99,235,0.35)}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(560px circle at var(--cx,50%) var(--cy,30%),rgba(96,165,250,0.18),transparent 60%)}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+.tag{transition:transform .3s,background-color .3s,color .3s}
+.tag:hover{transform:translateY(-4px);background-color:#2563EB;color:#FFFFFF}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,99,235,0.45)}100%{box-shadow:0 0 0 22px rgba(37,99,235,0)}}
+.pulse{animation:ring 2.2s ease-out infinite}
+.illu{transform:translateX(var(--tx,0px)) scale(1.04);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+@supports (animation-timeline: view()){
+@keyframes open{from{transform:scale(0.88);border-radius:60px}to{transform:scale(1);border-radius:28px}}
+.illu-wrap{animation:open linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+}
+.qimg{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.qrow:hover .qimg{transform:scale(1.04)}
+.qlink{transition:padding .3s}
+.qrow:hover .qlink{padding-right:8px}
+@media (max-width:760px){.qrow{grid-template-columns:1fr !important;gap:24px !important}.qrow span[style*="font-size:44px"]{font-size:30px !important}}
+@media (max-width:760px){.mega{font-size:52px !important}.sec-h{font-size:32px !important}}
+
+
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0}
+.fbtn{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.fbtn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 18px 40px rgba(15,40,120,0.35)}
+.fbtn .arr{display:inline-block;transition:transform .3s}
+.fbtn:hover .arr{transform:translateX(6px)}
+.flink{transition:color .25s}
+.flink:hover{color:#60A5FA !important}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+
+
+<div style="width:100%;background:#FFFFFF;color:#141414;overflow:hidden">
+<div class="progress" aria-hidden="true"></div>
+
+<header style="position:sticky;top:0;z-index:20;height:0">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:20px 28px">
+<a href="/" aria-label="메디심플 처음으로" style="display:flex;align-items:center;gap:10px;text-decoration:none">
+<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGCr1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHCr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGCr1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHCr1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:18px;font-weight:800;letter-spacing:-0.02em;color:#141414">메디심플</span><span style="font-size:10px;font-weight:600;letter-spacing:0.18em;color:#4A556E">MEDISIMFLE</span></span>
+</a>
+<button type="button" aria-label="메뉴 열기" style="width:48px;height:48px;border-radius:50%;background:#2563EB;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.15)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+</div>
+</header>
+
+<div style="position:sticky;top:0;z-index:19;height:0">
+<a href="#apply" aria-label="크리에이터 지원하기" class="pulse" style="position:absolute;right:28px;top:calc(100vh - 120px);width:84px;height:84px;border-radius:50%;background:#FFFFFF;box-shadow:0 10px 30px rgba(0,0,0,0.14);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none">
+<svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGCr2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHCr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGCr2)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHCr2)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="font-size:11px;font-weight:700;color:#141414">지원하기</span>
+</a>
+</div>
+
+<section data-move="box" style="padding:120px 0 0">
+<h1 class="mega en in1" style="margin:0 0 40px;padding:0 32px;font-size:120px;line-height:1;font-weight:700;letter-spacing:-0.03em;color:#2563EB">Next Doctor-Creator?</h1>
+<div class="in2" style="padding:0 32px">
+<div class="illu-wrap" style="overflow:hidden;border-radius:28px">
+<img class="illu" src="/assets/illu.jpg" alt="흰 가운을 입은 수달 캐릭터가 병원 로비에서 인사하는 일러스트" style="width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:28px;display:block;background:#E3ECFF">
+</div>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:180px 32px 140px">
+<p class="sec-h rise" style="margin:0;font-size:64px;line-height:1.3;font-weight:700;letter-spacing:-0.02em">우리는<br>다음 <span style="color:#2563EB">닥터 크리에이터</span>를<br>찾고 있어요.</p>
+</section>
+
+<section style="padding:0 0 160px">
+<div style="max-width:1200px;margin:0 auto 48px;padding:0 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+<h2 class="sec-h" style="margin:0;font-size:44px;font-weight:700">닥터 크리에이터로 가는 과정</h2>
+<p class="en" style="margin:0;font-size:15px;letter-spacing:0.18em;color:#6B6560">WHAT WE BUILD</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="track goL">
+<span class="tag">#채널 진단</span><span class="tag">#전문 분야 콘셉트</span><span class="tag">#쇼츠 기획</span><span class="tag">#대본 작성</span><span class="tag">#촬영 대행</span><span class="tag">#편집·자막</span><span class="tag">#업로드 운영</span><span class="tag">#성장 리포트</span><span class="tag">#채널 진단</span><span class="tag">#전문 분야 콘셉트</span><span class="tag">#쇼츠 기획</span><span class="tag">#대본 작성</span><span class="tag">#촬영 대행</span><span class="tag">#편집·자막</span><span class="tag">#업로드 운영</span><span class="tag">#성장 리포트</span>
+</div>
+<div class="track goR">
+<span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#의료광고 사전 검토</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#브랜드 협업</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#광고 매칭</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#방송 출연</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#강연 섭외</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#책 출간</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#병원 브랜딩</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#팬덤 빌딩</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#의료광고 사전 검토</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#브랜드 협업</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#광고 매칭</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#방송 출연</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#강연 섭외</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#책 출간</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#병원 브랜딩</span><span class="tag" style="background:#2563EB;color:#FFFFFF;border-color:#2563EB">#팬덤 빌딩</span>
+</div>
+<div class="track goL">
+<span class="tag">#크리에이터 매니지먼트</span><span class="tag">#계약·정산</span><span class="tag">#법무·세무</span><span class="tag">#성과 분석</span><span class="tag">#콘텐츠 피드백</span><span class="tag">#촬영 코칭</span><span class="tag">#진료 일정 맞춤 촬영</span><span class="tag">#스튜디오 제공</span><span class="tag">#크리에이터 매니지먼트</span><span class="tag">#계약·정산</span><span class="tag">#법무·세무</span><span class="tag">#성과 분석</span><span class="tag">#콘텐츠 피드백</span><span class="tag">#촬영 코칭</span><span class="tag">#진료 일정 맞춤 촬영</span><span class="tag">#스튜디오 제공</span>
+</div>
+</div>
+</section>
+
+<section style="background:#141414;color:#FFFFFF">
+<div style="max-width:1200px;margin:0 auto;padding:120px 32px 48px;display:flex;flex-direction:column;gap:40px">
+<p style="margin:0;font-size:24px;color:#CFCAC4">진료실의 설명은 이미 충분히 좋아요. 이제 <span style="color:#7DB4FF;font-weight:700">더 많은 사람에게</span> 닿을 차례예요.</p>
+</div>
+<div aria-hidden="false" style="overflow:hidden;padding:8px 0">
+<div class="track goL" style="animation-duration:24s">
+<span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span><span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span><span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span><span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span><span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span><span style="font-size:120px;line-height:1.05;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:56px">Unlock<span style="color:#7DB4FF">Your</span>Voice<span style="color:#2563EB;margin-left:56px">✦</span></span>
+</div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 32px 120px">
+<a href="#apply" class="mag" style="align-self:flex-start;text-decoration:none;background:#2563EB;color:#FFFFFF;font-weight:700;font-size:19px;padding:18px 34px;border-radius:999px">크리에이터 지원하기 →</a>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:160px 32px 120px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:72px">
+<h2 class="sec-h" style="margin:0;font-size:52px;line-height:1.25;font-weight:800;letter-spacing:-0.03em">원장님 인터뷰,<br>이렇게 <span style="color:#2563EB">만들었습니다.</span></h2>
+<p style="margin:0;max-width:360px;font-size:16px;line-height:1.75;color:#5A5550">병원 인테리어 기업 우리집인테리어디자인의 원장님 인터뷰 시리즈를 기획·촬영·편집부터 쇼츠 재가공까지 맡았어요. 롱폼 5편, 쇼츠 14편.</p>
+</div>
+<div style="display:flex;flex-direction:column">
+
+<a href="https://www.youtube.com/watch?v=XDwfGCAVJnM" class="qrow rise" style="text-decoration:none;color:#141414;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:48px 0;border-top:1px solid #E6E2DD">
+<span style="display:block;aspect-ratio:4/5;max-height:460px;border-radius:24px;overflow:hidden;background:#E9E3DC"><img class="qimg" src="/assets/h3.jpg" alt="운정중앙한의원 조영호 대표원장 인터뷰" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="display:flex;flex-direction:column;gap:28px">
+<span style="font-size:13px;font-weight:700;letter-spacing:0.08em;color:#8A847E">01 — 롱폼 인터뷰 · 4분 39초</span>
+<span style="font-size:40px;line-height:1.35;font-weight:800;letter-spacing:-0.03em">대본 대신 대화로, 원장님의 진짜 표정을 담습니다.</span>
+<span style="display:flex;flex-direction:column;gap:10px;padding-left:20px;border-left:2px solid #2563EB"><span style="font-size:19px;line-height:1.6;color:#3F3B37">“개원 준비하시는 원장님이 오셔서 사진도 찍어 가시더라고요.”</span><span style="font-size:14px;color:#8A847E">파주 운정중앙한의원 조영호 대표원장</span></span>
+<span class="qlink" style="align-self:flex-start;font-size:15px;font-weight:700;color:#2563EB;border-bottom:1.5px solid #2563EB;padding-bottom:4px">인터뷰 영상 보기 →</span>
+</span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=8oerATybc_E" class="qrow rise" style="text-decoration:none;color:#141414;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:48px 0;border-top:1px solid #E6E2DD">
+<span style="display:block;aspect-ratio:4/5;max-height:460px;border-radius:24px;overflow:hidden;background:#E9E3DC"><img class="qimg" src="/assets/h1.jpg" alt="이안한의원 한봉엽 대표원장 인터뷰" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="display:flex;flex-direction:column;gap:28px">
+<span style="font-size:13px;font-weight:700;letter-spacing:0.08em;color:#8A847E">02 — 롱폼 인터뷰 · 4분 35초</span>
+<span style="font-size:40px;line-height:1.35;font-weight:800;letter-spacing:-0.03em">누수 사고부터 재개원까지, 5개월의 이야기를 한 편으로.</span>
+<span style="display:flex;flex-direction:column;gap:10px;padding-left:20px;border-left:2px solid #2563EB"><span style="font-size:19px;line-height:1.6;color:#3F3B37">“이 공간에서 이런 도면이 나올 수 있구나, 정말 놀랐습니다.”</span><span style="font-size:14px;color:#8A847E">성북 이안한의원 한봉엽 대표원장</span></span>
+<span class="qlink" style="align-self:flex-start;font-size:15px;font-weight:700;color:#2563EB;border-bottom:1.5px solid #2563EB;padding-bottom:4px">인터뷰 영상 보기 →</span>
+</span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=GY7ASWR7mb0" class="qrow rise" style="text-decoration:none;color:#141414;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:48px 0;border-top:1px solid #E6E2DD">
+<span style="display:block;aspect-ratio:4/5;max-height:460px;border-radius:24px;overflow:hidden;background:#E9E3DC"><img class="qimg" src="/assets/h4.jpg" alt="코어한의원 남이현 대표원장 인터뷰" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="display:flex;flex-direction:column;gap:28px">
+<span style="font-size:13px;font-weight:700;letter-spacing:0.08em;color:#8A847E">03 — 롱폼 + 쇼츠</span>
+<span style="font-size:40px;line-height:1.35;font-weight:800;letter-spacing:-0.03em">한 번의 촬영으로, 롱폼과 쇼츠를 함께 만듭니다.</span>
+<span style="display:flex;flex-direction:column;gap:10px;padding-left:20px;border-left:2px solid #2563EB"><span style="font-size:19px;line-height:1.6;color:#3F3B37">“이런 한의원 처음 봐요. 피부과보다 더 좋아 보여요. — 환자분들이 남긴 말”</span><span style="font-size:14px;color:#8A847E">코어한의원 남이현 대표원장</span></span>
+<span class="qlink" style="align-self:flex-start;font-size:15px;font-weight:700;color:#2563EB;border-bottom:1.5px solid #2563EB;padding-bottom:4px">인터뷰 영상 보기 →</span>
+</span>
+</a>
+
+</div>
+</section>
+
+<section style="background:#F6F3EF;overflow:hidden">
+<div style="max-width:1200px;margin:0 auto;padding:140px 32px 56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+<h2 class="sec-h" style="margin:0;font-size:44px;font-weight:800;letter-spacing:-0.02em">함께 성장하는 얼굴들</h2>
+<p class="en" style="margin:0;font-size:64px;line-height:0.95;font-weight:800;color:#2563EB">Grow<br>Louder.</p>
+</div>
+<div class="track goL" style="padding:0 0 140px;animation-duration:46s">
+
+<a href="https://www.youtube.com/shorts/1V-zPG0lZGg" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/1V-zPG0lZGg_1.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/S8TIpLR6xNU" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/S8TIpLR6xNU_2.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/et0u6jS5v24" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/et0u6jS5v24_2.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/ujI7KxGRmt8" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/ujI7KxGRmt8_3.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/ByGKuhGQ7jc" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/ByGKuhGQ7jc_3.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/TnCDmAx4twU" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/TnCDmAx4twU_1.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/1V-zPG0lZGg" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/1V-zPG0lZGg_1.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/S8TIpLR6xNU" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/S8TIpLR6xNU_2.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/et0u6jS5v24" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/et0u6jS5v24_2.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/ujI7KxGRmt8" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/ujI7KxGRmt8_3.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/ByGKuhGQ7jc" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/ByGKuhGQ7jc_3.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+<a href="https://www.youtube.com/shorts/TnCDmAx4twU" class="lift" style="flex:none;width:240px;margin-right:20px;text-decoration:none;display:block;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#E9E3DC;box-shadow:0 18px 40px rgba(20,20,20,0.10)"><img src="/assets/TnCDmAx4twU_1.jpg" alt="원장님 인터뷰 쇼츠" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:160px 32px;display:flex;flex-wrap:wrap;gap:56px">
+<div style="flex:1 1 360px">
+<p class="en" style="margin:0 0 14px;font-size:14px;letter-spacing:0.18em;color:#6B6560">OUR PROMISE</p>
+<p style="margin:0;font-size:40px;line-height:1.4;font-weight:700">안녕하세요.<br>의료인의 목소리를 키우는<br>성장 파트너, <span style="color:#2563EB">메디심플</span>입니다.</p>
+</div>
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:20px;font-size:18px;line-height:1.8;color:#3F3B37">
+<p style="margin:0">진료하면서 채널까지 혼자 운영하기는 어렵습니다. 메디심플은 기획, 촬영, 편집, 의료광고 검토, 브랜드 협업, 정산까지 의료인이 혼자 감당하기 어려운 일을 함께 풉니다.</p>
+<p style="margin:0">선생님은 진료실에서 하던 설명을 카메라 앞에서 하시면 됩니다. 나머지는 저희가 하겠습니다.</p>
+</div>
+</section>
+
+<section id="apply" style="background:linear-gradient(180deg,#FFFFFF 0%,#E3ECFF 45%,#2563EB 100%)">
+<div style="max-width:880px;margin:0 auto;padding:140px 32px 160px">
+<p class="en" style="margin:0 0 14px;font-size:14px;letter-spacing:0.18em;color:#6B6560">CREATOR · APPLY</p>
+<h2 class="sec-h" style="margin:0 0 40px;font-size:48px;line-height:1.3;font-weight:700">다음 닥터 크리에이터를<br>기다리고 있어요.</h2>
+<div data-done hidden>
+<div style="background:#FFFFFF;border-radius:24px;padding:48px 40px;display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+<p style="margin:0;font-size:26px;font-weight:700">지원이 접수되었습니다</p>
+<p style="margin:0;font-size:16px;color:#5A5550">면허와 채널을 확인한 뒤 연락드리겠습니다.</p>
+<button type="button" data-reset style="margin-top:8px;font:inherit;font-size:15px;background:transparent;color:#141414;border:1px solid #D6D3CF;border-radius:999px;padding:12px 24px;cursor:pointer;min-height:44px">다시 작성</button>
+</div>
+</div>
+<div data-editing>
+<form style="background:#FFFFFF;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 20px 60px rgba(0,0,0,0.08)">
+<fieldset style="border:0;margin:0;padding:0">
+<legend style="font-size:15px;font-weight:700;margin-bottom:12px;padding:0">면허 종류</legend>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+
+<button type="button" data-chip="의사" aria-pressed="true" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#141414;color:#FFFFFF;border:1px solid #141414;font-weight:700">의사</button>
+
+<button type="button" data-chip="한의사" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#FFFFFF;color:#3F3B37;border:1px solid #D6D3CF">한의사</button>
+
+<button type="button" data-chip="치과의사" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#FFFFFF;color:#3F3B37;border:1px solid #D6D3CF">치과의사</button>
+
+<button type="button" data-chip="약사" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#FFFFFF;color:#3F3B37;border:1px solid #D6D3CF">약사</button>
+
+<button type="button" data-chip="기타 의료인" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#FFFFFF;color:#3F3B37;border:1px solid #D6D3CF">기타 의료인</button>
+
+</div>
+</fieldset>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px">
+<div style="display:flex;flex-direction:column;gap:8px"><label for="c-name" style="font-size:15px">이름 *</label><input id="c-name" class="fld" type="text" name="c-name" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="c-field" style="font-size:15px">전문 분야</label><input id="c-field" class="fld" type="text" placeholder="예) 피부과 전문의" name="c-field"></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="c-phone" style="font-size:15px">연락처 *</label><input id="c-phone" class="fld" type="tel" placeholder="010-0000-0000" name="c-phone" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="c-link" style="font-size:15px">운영 중인 채널 (선택)</label><input id="c-link" class="fld" type="url" placeholder="인스타그램·유튜브 링크" name="c-link"></div>
+</div>
+<div style="display:flex;gap:12px;align-items:flex-start"><input id="c-agree" type="checkbox" style="width:22px;height:22px;margin:2px 0 0;flex:none" name="c-agree" required><label for="c-agree" style="font-size:14px;line-height:1.6;color:#3F3B37">개인정보 수집·이용(이름, 연락처 / 지원 검토 목적 / 상담 종료 후 1년)에 동의합니다.</label></div>
+<button type="submit" class="mag" style="align-self:flex-start;font:inherit;font-size:19px;font-weight:700;background:#2563EB;color:#FFFFFF;border:0;border-radius:999px;padding:18px 40px;cursor:pointer;min-height:56px">크리에이터 지원하기 →</button>
+</form>
+</div>
+</div>
+</section>
+
+
+
+<div style="width:100%;font-family:'Pretendard',system-ui,sans-serif;color:#0E1526;padding:40px 0 0;box-sizing:border-box">
+
+<section style="padding:0 28px">
+<div style="max-width:1200px;margin:0 auto;padding:72px 64px;border-radius:40px;box-sizing:border-box;background:linear-gradient(135deg,#1D4ED8,#3B82F6);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;color:#FFFFFF">
+<p style="margin:0;font-size:38px;line-height:1.35;font-weight:800;letter-spacing:-0.02em">우리 제품도 <span style="color:#BFD7FF">의사·약사 릴스</span>로<br>소개하고 싶다면?</p>
+<a href="/brand#inquiry" class="fbtn" style="text-decoration:none;background:#FFFFFF;color:#1D4ED8;font-weight:800;font-size:18px;padding:20px 36px;border-radius:999px;box-shadow:0 10px 30px rgba(15,40,120,0.25)">광고 문의하기 <span class="arr">→</span></a>
+</div>
+</section>
+
+<footer style="max-width:1200px;margin:0 auto;padding:72px 28px 56px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-start;padding-bottom:36px;border-bottom:1px solid rgba(37,99,235,0.15)">
+<a href="/" aria-label="메디심플 처음으로" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#0E1526">
+<svg width="44" height="44" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGFo1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHFo1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGFo1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHFo1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:22px;font-weight:800;letter-spacing:-0.02em;">메디심플</span><span style="font-size:11px;font-weight:600;letter-spacing:0.18em;color:#4A556E">MEDISIMFLE</span></span>
+</a>
+<nav aria-label="하단 메뉴" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;font-weight:600">
+<a href="/brand" class="flink" style="text-decoration:none;color:#0E1526;padding:10px 0">광고주</a>
+<a href="/creator" class="flink" style="text-decoration:none;color:#0E1526;padding:10px 0">크리에이터 지원</a>
+<a href="/instagram" class="flink" style="text-decoration:none;color:#0E1526;padding:10px 0">인스타그램</a>
+<a href="/brand#inquiry" class="flink" style="text-decoration:none;color:#0E1526;padding:10px 0">광고 문의</a>
+</nav>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:28px;font-size:13px;line-height:1.9;color:#4A556E">
+<p style="margin:0">메디심플 · 상호 공오삼 · 대표 유지혜 · 사업자등록번호 719-25-02333<br>서울특별시 성동구 연무장5길 18, 2층 201호 (성수동2가, 에이치디앤텍빌딩)</p>
+<p style="margin:0">E. <a href="mailto:contact@simfle.ai" style="color:inherit">contact@simfle.ai</a><br>© 2026 공오삼(메디심플). All rights reserved.</p>
+</div>
+</footer>
+
+</div>
+
+
+</div>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

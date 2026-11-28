@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광고주를 위한 메디심플</title>
+<meta name="description" content="고객이 먼저 믿는 캠페인. 의사·약사 크리에이터 광고 매칭과 영상 제작 대행.">
+<meta property="og:title" content="광고주를 위한 메디심플">
+<meta property="og:description" content="고객이 먼저 믿는 캠페인. 의사·약사 크리에이터 광고 매칭과 영상 제작 대행.">
+<meta property="og:image" content="/assets/hero1.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0;background:#050814;color:#F2F4F8;font-family:'Pretendard',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#F2F4F8}a:hover{color:#FFFFFF}
+.track{display:flex;width:max-content}
+@keyframes left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.goL{animation:left 50s linear infinite}.goR{animation:right 56s linear infinite}
+.fast{animation-duration:28s}
+.track:hover{animation-play-state:paused}
+.card{flex:none;width:260px;height:340px;border-radius:18px;overflow:hidden;border:1px solid rgba(125,180,255,0.35);box-shadow:0 24px 50px rgba(0,0,0,0.55);margin-right:24px;position:relative}
+.card img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.05);transition:filter .4s}
+.card:hover img{filter:grayscale(0)}
+.card .cap{white-space:nowrap;position:absolute;left:14px;bottom:14px;font-size:13px;font-weight:600;color:#FFFFFF;background:rgba(37,99,235,0.85);padding:6px 12px;border-radius:999px}
+.outline{color:transparent;-webkit-text-stroke:2px #7DB4FF}
+.fld{width:100%;box-sizing:border-box;background:#0C1224;border:1px solid #26304A;border-radius:12px;color:#F2F4F8;font:inherit;font-size:16px;padding:14px 16px;min-height:52px}
+.fld::placeholder{color:#8792AA}
+.row:hover{background:rgba(37,99,235,0.08)}
+@supports (animation-timeline: view()){
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#93C5FD,#2563EB);z-index:60;pointer-events:none}
+@keyframes prog{to{transform:scaleX(1)}}
+@supports (animation-timeline: scroll()){.progress{animation:prog linear both;animation-timeline:scroll(root)}}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.in1{animation:up .9s .15s both cubic-bezier(.2,.7,.2,1)}
+.in2{animation:up .9s .4s both cubic-bezier(.2,.7,.2,1)}
+.in3{animation:up .9s .65s both cubic-bezier(.2,.7,.2,1)}
+.lift{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,background-color .3s}
+.lift:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(37,99,235,0.18)}
+.mag{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.mag:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(37,99,235,0.35)}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(560px circle at var(--cx,50%) var(--cy,30%),rgba(96,165,250,0.18),transparent 60%)}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+.card{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.card:hover{transform:translateY(-14px) rotate(0deg) scale(1.05) !important;box-shadow:0 34px 60px rgba(37,99,235,0.35)}
+.row{transition:transform .4s cubic-bezier(.2,.7,.2,1),background .3s}
+.row:hover{transform:translateX(12px)}
+.hx{transform:translateX(var(--tx,0px));transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+@supports (animation-timeline: view()){
+@keyframes spin{from{transform:rotate(0deg) scale(0.85)}to{transform:rotate(90deg) scale(1.05)}}
+.plus{animation:spin linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+}
+.tl-dot{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tl-step:hover .tl-dot{transform:scale(1.12)}
+.vthumb img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.vcard:hover .vthumb img{transform:scale(1.06)}
+.vplay{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.vplay{transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.vcard:hover .vplay{transform:scale(1.12);opacity:1 !important}
+.scard{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.scard:hover{transform:translateY(-8px)}
+@media (max-width:760px){.tl{grid-template-columns:1fr !important;gap:36px}.tl-line{display:none}.wgrid{grid-template-columns:1fr !important}.wgrid a{grid-column:auto !important;grid-row:auto !important}}
+@media (max-width:760px){.hero-h{font-size:34px !important}.story{font-size:38px !important}.huge{font-size:72px !important}.card{width:180px;height:240px}}
+
+
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0}
+.fbtn{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.fbtn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 18px 40px rgba(15,40,120,0.35)}
+.fbtn .arr{display:inline-block;transition:transform .3s}
+.fbtn:hover .arr{transform:translateX(6px)}
+.flink{transition:color .25s}
+.flink:hover{color:#60A5FA !important}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+
+
+<div style="width:100%;background:#050814;color:#F2F4F8;overflow:hidden">
+<div class="progress" aria-hidden="true"></div>
+
+<header style="position:sticky;top:0;z-index:20;height:0">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:22px 28px">
+<a href="/" aria-label="메디심플 처음으로" style="display:flex;align-items:center;gap:10px;text-decoration:none">
+<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGBr1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHBr1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGBr1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHBr1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:18px;font-weight:800;letter-spacing:-0.02em;color:#F2F4F8">메디심플</span><span style="font-size:10px;font-weight:600;letter-spacing:0.18em;color:#9AA6C0">MEDISIMFLE</span></span>
+</a>
+<div style="display:flex;gap:10px;align-items:center">
+<a href="#inquiry" class="mag" style="text-decoration:none;font-size:14px;font-weight:700;background:#2563EB;color:#FFFFFF;padding:12px 20px;border-radius:999px">광고 문의</a>
+<button type="button" aria-label="메뉴 열기" style="width:44px;height:44px;border-radius:50%;background:rgba(40,48,70,0.85);border:1px solid rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;cursor:pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+</div>
+</div>
+</header>
+
+<section data-move="box" style="position:relative;padding:150px 0 80px;background:radial-gradient(ellipse at 50% 0%,#14244F 0%,#070C1C 55%,#050814 100%)">
+<div class="spot" aria-hidden="true"></div>
+<div style="position:relative;max-width:1200px;margin:0 auto 72px;padding:0 32px;text-align:center">
+<h1 class="hero-h in2" style="margin:0;font-size:60px;line-height:1.25;font-weight:800;letter-spacing:-0.03em">고객이 먼저 <span style="color:#7DB4FF">믿는</span> 캠페인을<br>만들어보세요.</h1>
+<p class="in3" style="margin:24px 0 0;font-size:19px;line-height:1.7;color:#AEB8CC">면허를 가진 의사·약사가 직접 설명하는 콘텐츠, 기획부터 집행까지 한 번에.</p>
+</div>
+<div class="hx" style="display:flex;flex-direction:column;gap:0">
+<div style="overflow:hidden;padding:36px 0 56px">
+<div class="track goL">
+
+<div class="card" style="transform:rotate(-3deg)"><img src="/assets/bw1.jpg" alt="병원 촬영 현장"><p class="cap" style="margin:0">병원 촬영 현장</p></div>
+
+<div class="card" style="transform:rotate(2deg)"><img src="/assets/bw2.jpg" alt="편집실"><p class="cap" style="margin:0">편집실</p></div>
+
+<div class="card" style="transform:rotate(-1.5deg)"><img src="/assets/bw3.jpg" alt="헬스케어 박람회"><p class="cap" style="margin:0">헬스케어 박람회</p></div>
+
+<div class="card" style="transform:rotate(3deg)"><img src="/assets/bw4.jpg" alt="약국 숏폼 촬영"><p class="cap" style="margin:0">약국 숏폼 촬영</p></div>
+
+<div class="card" style="transform:rotate(-2deg)"><img src="/assets/hero1.jpg" alt="진료실 인터뷰"><p class="cap" style="margin:0">진료실 인터뷰</p></div>
+
+<div class="card" style="transform:rotate(-3deg)"><img src="/assets/bw1.jpg" alt="병원 촬영 현장"><p class="cap" style="margin:0">병원 촬영 현장</p></div>
+
+<div class="card" style="transform:rotate(2deg)"><img src="/assets/bw2.jpg" alt="편집실"><p class="cap" style="margin:0">편집실</p></div>
+
+<div class="card" style="transform:rotate(-1.5deg)"><img src="/assets/bw3.jpg" alt="헬스케어 박람회"><p class="cap" style="margin:0">헬스케어 박람회</p></div>
+
+<div class="card" style="transform:rotate(3deg)"><img src="/assets/bw4.jpg" alt="약국 숏폼 촬영"><p class="cap" style="margin:0">약국 숏폼 촬영</p></div>
+
+<div class="card" style="transform:rotate(-2deg)"><img src="/assets/hero1.jpg" alt="진료실 인터뷰"><p class="cap" style="margin:0">진료실 인터뷰</p></div>
+
+</div>
+</div>
+<div style="overflow:hidden;padding:36px 0 56px">
+<div class="track goR">
+
+<div class="card" style="transform:rotate(-1.5deg)"><img src="/assets/a1.jpg" alt="운정중앙한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">운정중앙한의원</p></div>
+
+<div class="card" style="transform:rotate(3deg)"><img src="/assets/a2.jpg" alt="이안한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">이안한의원</p></div>
+
+<div class="card" style="transform:rotate(-2deg)"><img src="/assets/a3.jpg" alt="코어한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">코어한의원</p></div>
+
+<div class="card" style="transform:rotate(-3deg)"><img src="/assets/a4.jpg" alt="가좌고한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">가좌고한의원</p></div>
+
+<div class="card" style="transform:rotate(2deg)"><img src="/assets/a5.jpg" alt="365경희사대한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">365경희사대한의원</p></div>
+
+<div class="card" style="transform:rotate(-1.5deg)"><img src="/assets/a6.jpg" alt="이안한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">이안한의원</p></div>
+
+<div class="card" style="transform:rotate(3deg)"><img src="/assets/a1.jpg" alt="운정중앙한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">운정중앙한의원</p></div>
+
+<div class="card" style="transform:rotate(-2deg)"><img src="/assets/a2.jpg" alt="이안한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">이안한의원</p></div>
+
+<div class="card" style="transform:rotate(-3deg)"><img src="/assets/a3.jpg" alt="코어한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">코어한의원</p></div>
+
+<div class="card" style="transform:rotate(2deg)"><img src="/assets/a4.jpg" alt="가좌고한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">가좌고한의원</p></div>
+
+<div class="card" style="transform:rotate(-1.5deg)"><img src="/assets/a5.jpg" alt="365경희사대한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">365경희사대한의원</p></div>
+
+<div class="card" style="transform:rotate(3deg)"><img src="/assets/a6.jpg" alt="이안한의원"><p class="cap" style="margin:0;top:20px;bottom:auto">이안한의원</p></div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Trusted voices, better results" style="padding:56px 0;border-top:1px solid #1A2440;border-bottom:1px solid #1A2440;overflow:hidden">
+<div class="track goL fast" style="align-items:center">
+
+<span class="huge" style="font-size:128px;line-height:1;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:48px">Trusted <span class="outline">Voices</span> <span style="color:#2563EB">✦</span> Better <span style="color:#7DB4FF">Results</span> <span style="color:#2563EB">✦</span></span>
+
+<span class="huge" style="font-size:128px;line-height:1;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:48px">Trusted <span class="outline">Voices</span> <span style="color:#2563EB">✦</span> Better <span style="color:#7DB4FF">Results</span> <span style="color:#2563EB">✦</span></span>
+
+<span class="huge" style="font-size:128px;line-height:1;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:48px">Trusted <span class="outline">Voices</span> <span style="color:#2563EB">✦</span> Better <span style="color:#7DB4FF">Results</span> <span style="color:#2563EB">✦</span></span>
+
+<span class="huge" style="font-size:128px;line-height:1;font-weight:800;letter-spacing:-0.03em;white-space:nowrap;margin-right:48px">Trusted <span class="outline">Voices</span> <span style="color:#2563EB">✦</span> Better <span style="color:#7DB4FF">Results</span> <span style="color:#2563EB">✦</span></span>
+
+</div>
+</section>
+
+<section style="position:relative;padding:180px 0 160px">
+<div class="plus" aria-hidden="true" style="position:absolute;right:-140px;top:110px;width:760px;height:760px">
+<div style="position:absolute;left:280px;top:0;width:200px;height:760px;border-radius:44px;background:linear-gradient(180deg,#2563EB,#0B1A44)"></div>
+<div style="position:absolute;left:0;top:280px;width:760px;height:200px;border-radius:44px;background:linear-gradient(90deg,#0B1A44,#2563EB 50%,#0B1A44)"></div>
+</div>
+<div style="position:relative;max-width:1200px;margin:0 auto;padding:0 32px;display:flex;flex-direction:column;gap:110px">
+<p class="story rise" style="margin:0;font-size:68px;line-height:1.25;font-weight:800;letter-spacing:-0.03em">의사와 약사의<br><span style="color:#7DB4FF">한마디는</span></p>
+<p class="story rise" style="margin:0;font-size:68px;line-height:1.25;font-weight:800;letter-spacing:-0.03em">광고가 아니라<br><span style="color:#7DB4FF">정보로</span> 기억되고</p>
+<p class="story rise" style="margin:0;font-size:68px;line-height:1.25;font-weight:800;letter-spacing:-0.03em">그 신뢰가<br><span style="background:#2563EB;color:#FFFFFF;padding:0 14px;border-radius:12px">구매로</span> 이어집니다.</p>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:0 32px 140px">
+<p style="margin:0 0 12px;font-size:14px;font-weight:700;letter-spacing:0.22em;color:#7DB4FF">WHAT WE DO</p>
+<h2 style="margin:0 0 40px;font-size:44px;font-weight:800;letter-spacing:-0.02em">광고는 <span style="color:#7DB4FF">연결</span>하고, 영상은 <span style="color:#7DB4FF">대신</span> 만듭니다.</h2>
+<div style="border-top:1px solid #1E2A48">
+<div class="row rise" style="display:flex;flex-wrap:wrap;gap:24px;align-items:baseline;padding:44px 16px;border-bottom:1px solid #1E2A48;border-radius:12px">
+<span style="flex:0 0 100px;font-size:22px;font-weight:800;color:#7DB4FF">01</span>
+<p style="flex:1 1 300px;margin:0;font-size:36px;font-weight:800">크리에이터 광고 매칭</p>
+<p style="flex:1 1 360px;margin:0;font-size:17px;line-height:1.7;color:#AEB8CC">품목에 맞는 전문의·약사를 제안하고 섭외, 계약, 집행, 성과 리포트까지 맡습니다.</p>
+</div>
+<div class="row rise" style="display:flex;flex-wrap:wrap;gap:24px;align-items:baseline;padding:44px 16px;border-bottom:1px solid #1E2A48;border-radius:12px">
+<span style="flex:0 0 100px;font-size:22px;font-weight:800;color:#7DB4FF">02</span>
+<p style="flex:1 1 300px;margin:0;font-size:36px;font-weight:800">영상 제작 대행</p>
+<p style="flex:1 1 360px;margin:0;font-size:17px;line-height:1.7;color:#AEB8CC">릴스·쇼츠·유튜브·브랜디드 영상을 기획, 대본, 촬영, 편집, 업로드까지. 병원·브랜드 채널 운영도 대행합니다.</p>
+</div>
+<div class="row rise" style="display:flex;flex-wrap:wrap;gap:24px;align-items:baseline;padding:44px 16px;border-bottom:1px solid #1E2A48;border-radius:12px">
+<span style="flex:0 0 100px;font-size:22px;font-weight:800;color:#7DB4FF">03</span>
+<p style="flex:1 1 300px;margin:0;font-size:36px;font-weight:800">의료광고 사전 검토</p>
+<p style="flex:1 1 360px;margin:0;font-size:17px;line-height:1.7;color:#AEB8CC">업로드 전 대본과 편집본을 관련 기준에 맞춰 확인합니다. 면허를 확인한 의료인만 출연합니다.</p>
+</div>
+</div>
+</section>
+
+<section aria-label="협업 가능한 품목" style="padding:0 0 140px;overflow:hidden">
+<div class="track goR fast">
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#화장품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#건강기능식품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#일반의약품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#의료기기</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#병원·의원</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#헬스케어 서비스</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#이너뷰티</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#반려동물 헬스케어</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#화장품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#건강기능식품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#일반의약품</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#의료기기</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#병원·의원</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#헬스케어 서비스</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB">#이너뷰티</span>
+
+<span style="font-size:24px;font-weight:700;padding:18px 32px;border-radius:999px;white-space:nowrap;margin-right:14px;background:transparent;color:#7DB4FF;border:1px solid #2A3A66">#반려동물 헬스케어</span>
+
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:0 32px 140px">
+<h2 style="margin:0 0 64px;font-size:44px;font-weight:800;letter-spacing:-0.02em">문의부터 리포트까지 <span style="color:#7DB4FF">5단계</span></h2>
+<ol class="tl" style="list-style:none;margin:0;padding:0;position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))">
+<li class="tl-line" aria-hidden="true" style="position:absolute;left:10%;right:10%;top:31px;height:2px;background:linear-gradient(90deg,#2563EB,#7DB4FF,#26365E)"></li>
+
+<li class="rise tl-step" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 14px">
+<span class="tl-dot" style="width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#FFFFFF;background:#2563EB;border:2px solid #2563EB;box-shadow:0 0 0 8px #050814">01</span>
+<p style="margin:10px 0 0;font-size:22px;font-weight:800">문의 접수</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#AEB8CC;max-width:200px">품목, 목표, 예산, 일정을 알려주세요.</p>
+</li>
+
+<li class="rise tl-step" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 14px">
+<span class="tl-dot" style="width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#FFFFFF;background:#0C1730;border:2px solid #2A3A66;box-shadow:0 0 0 8px #050814">02</span>
+<p style="margin:10px 0 0;font-size:22px;font-weight:800">크리에이터 제안</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#AEB8CC;max-width:200px">전문 분야와 채널 성과로 후보를 추천합니다.</p>
+</li>
+
+<li class="rise tl-step" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 14px">
+<span class="tl-dot" style="width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#FFFFFF;background:#0C1730;border:2px solid #2A3A66;box-shadow:0 0 0 8px #050814">03</span>
+<p style="margin:10px 0 0;font-size:22px;font-weight:800">기획·사전 검토</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#AEB8CC;max-width:200px">대본을 쓰고 의료광고 기준을 먼저 확인합니다.</p>
+</li>
+
+<li class="rise tl-step" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 14px">
+<span class="tl-dot" style="width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#FFFFFF;background:#0C1730;border:2px solid #2A3A66;box-shadow:0 0 0 8px #050814">04</span>
+<p style="margin:10px 0 0;font-size:22px;font-weight:800">촬영·편집</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#AEB8CC;max-width:200px">자체 제작팀이 촬영부터 자막까지 맡습니다.</p>
+</li>
+
+<li class="rise tl-step" style="position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:0 14px">
+<span class="tl-dot" style="width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#FFFFFF;background:#0C1730;border:2px solid #2A3A66;box-shadow:0 0 0 8px #050814">05</span>
+<p style="margin:10px 0 0;font-size:22px;font-weight:800">집행·리포트</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#AEB8CC;max-width:200px">업로드 후 조회·반응 데이터를 정리합니다.</p>
+</li>
+
+</ol>
+</section>
+
+<section id="work" style="max-width:1200px;margin:0 auto;padding:0 32px 140px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px">
+<div style="flex:1 1 560px">
+<p style="margin:0 0 16px"><span style="display:inline-block;font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;background:#13204A;color:#7DB4FF">CLIENT · 우리집인테리어디자인</span></p>
+<h2 style="margin:0;font-size:44px;line-height:1.3;font-weight:800;letter-spacing:-0.02em">의사가 직접 출연하는<br><span style="color:#7DB4FF">브랜드 컨텐츠</span>를 만듭니다.</h2>
+</div>
+</div>
+<div class="wgrid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px">
+
+<a href="https://www.youtube.com/watch?v=cxpgaFpbDpk" class="vcard rise" style="grid-column:span 2;grid-row:span 2;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:12px">
+<span class="vthumb" style="position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid #1E2A48">
+<img src="/assets/L_cxpgaFpbDpk.jpg" alt="오래된 건물이 새 병원으로! 40평대 한의원 인테리어 후기" style="width:100%;height:100%;object-fit:cover;display:block">
+<span class="vplay" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(37,99,235,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.35);opacity:1"><svg width="40%" height="40%" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#FFFFFF"></path></svg></span>
+<span style="position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,0.75);color:#FFFFFF;padding:3px 8px;border-radius:6px">4:11</span>
+</span>
+<span style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;color:#7DB4FF">인천 서구 가좌고한의원 · 고병찬 대표원장</span><span style="font-size:22px;font-weight:700;line-height:1.45">오래된 건물이 새 병원으로! 40평대 한의원 인테리어 후기</span></span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=1Q-kMzZwDpM" class="vcard rise" style=";text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:12px">
+<span class="vthumb" style="position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid #1E2A48">
+<img src="/assets/L_1Q-kMzZwDpM.jpg" alt="한의원 인테리어 하자 때문에 골치 아프기 싫다면? 1년째 하자 0건의 비결" style="width:100%;height:100%;object-fit:cover;display:block">
+<span class="vplay" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(37,99,235,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.35);opacity:0"><svg width="40%" height="40%" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#FFFFFF"></path></svg></span>
+<span style="position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,0.75);color:#FFFFFF;padding:3px 8px;border-radius:6px">4:28</span>
+</span>
+<span style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;color:#7DB4FF">인천 검단 365경희사대한의원 · 이한영 대표원장</span><span style="font-size:15px;font-weight:700;line-height:1.45">한의원 인테리어 하자 때문에 골치 아프기 싫다면? 1년째 하자 0건의 비결</span></span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=8oerATybc_E" class="vcard rise" style=";text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:12px">
+<span class="vthumb" style="position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid #1E2A48">
+<img src="/assets/L_8oerATybc_E.jpg" alt="병원 인테리어, 도면에서 신세계를 봤습니다. 원장님 체력까지 아끼는 동선 설계의 비밀" style="width:100%;height:100%;object-fit:cover;display:block">
+<span class="vplay" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(37,99,235,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.35);opacity:0"><svg width="40%" height="40%" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#FFFFFF"></path></svg></span>
+<span style="position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,0.75);color:#FFFFFF;padding:3px 8px;border-radius:6px">4:35</span>
+</span>
+<span style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;color:#7DB4FF">성북 이안한의원 · 한봉엽 대표원장</span><span style="font-size:15px;font-weight:700;line-height:1.45">병원 인테리어, 도면에서 신세계를 봤습니다. 원장님 체력까지 아끼는 동선 설계의 비밀</span></span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=XDwfGCAVJnM" class="vcard rise" style=";text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:12px">
+<span class="vthumb" style="position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid #1E2A48">
+<img src="/assets/L_XDwfGCAVJnM.jpg" alt="개원 준비 원장님들이 감탄하는 한의원 인테리어, “다른 병원에서 사진 찍고 가네요”" style="width:100%;height:100%;object-fit:cover;display:block">
+<span class="vplay" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(37,99,235,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.35);opacity:0"><svg width="40%" height="40%" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#FFFFFF"></path></svg></span>
+<span style="position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,0.75);color:#FFFFFF;padding:3px 8px;border-radius:6px">4:39</span>
+</span>
+<span style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;color:#7DB4FF">파주 운정중앙한의원 · 조영호 대표원장</span><span style="font-size:15px;font-weight:700;line-height:1.45">개원 준비 원장님들이 감탄하는 한의원 인테리어, “다른 병원에서 사진 찍고 가네요”</span></span>
+</a>
+
+<a href="https://www.youtube.com/watch?v=GY7ASWR7mb0" class="vcard rise" style=";text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:12px">
+<span class="vthumb" style="position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid #1E2A48">
+<img src="/assets/L_GY7ASWR7mb0.jpg" alt="“여기 한의원 맞나요?” 환자들이 감탄하는 프리미엄 한의원 인테리어 후기" style="width:100%;height:100%;object-fit:cover;display:block">
+<span class="vplay" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(37,99,235,0.92);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,0.35);opacity:0"><svg width="40%" height="40%" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#FFFFFF"></path></svg></span>
+<span style="position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;background:rgba(0,0,0,0.75);color:#FFFFFF;padding:3px 8px;border-radius:6px">4:53</span>
+</span>
+<span style="display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:700;color:#7DB4FF">코어한의원 · 남이현 대표원장</span><span style="font-size:15px;font-weight:700;line-height:1.45">“여기 한의원 맞나요?” 환자들이 감탄하는 프리미엄 한의원 인테리어 후기</span></span>
+</a>
+
+</div>
+<p style="margin:56px 0 18px;font-size:20px;font-weight:800">쇼츠 <span style="color:#7DB4FF">14편</span></p>
+</section>
+<section aria-label="쇼츠 제작 사례" style="padding:0 0 140px;overflow:hidden">
+<div class="track goL" style="padding:10px 0 20px">
+
+<a href="https://www.youtube.com/shorts/tofuQPF3JKM" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/tofuQPF3JKM.jpg" alt="깐깐한 건물주도 칭찬하는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">깐깐한 건물주도 칭찬하는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/D9tCs8nttZc" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/D9tCs8nttZc.jpg" alt="내 일처럼 알아서 꼼꼼하게 해결하는 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">내 일처럼 알아서 꼼꼼하게 해결하는 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ymddqx3f3H0" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ymddqx3f3H0.jpg" alt="90년 이전 건물이 이렇게 바뀌었어요" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">90년 이전 건물이 이렇게 바뀌었어요</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/S8TIpLR6xNU" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/S8TIpLR6xNU.jpg" alt="동료 원장님들이 부러워하는 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">동료 원장님들이 부러워하는 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/BbTOuKkZmqk" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/BbTOuKkZmqk.jpg" alt="1년째 하자 0건의 비결" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">1년째 하자 0건의 비결</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ByGKuhGQ7jc" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ByGKuhGQ7jc.jpg" alt="5개 업체 중 견적이 가장 투명했던" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">5개 업체 중 견적이 가장 투명했던</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/TnCDmAx4twU" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/TnCDmAx4twU.jpg" alt="원장실과 치료실 동선까지 배려한 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">원장실과 치료실 동선까지 배려한 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/xiqSlpAsero" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/xiqSlpAsero.jpg" alt="작은 공간도 알차게 활용하는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">작은 공간도 알차게 활용하는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/1V-zPG0lZGg" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/1V-zPG0lZGg.jpg" alt="내 일처럼 진심을 다하는 한의원 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">내 일처럼 진심을 다하는 한의원 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/vmMc0-ygIYQ" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/vmMc0-ygIYQ.jpg" alt="타이트한 일정에도 믿고 맡길 수 있는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">타이트한 일정에도 믿고 맡길 수 있는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/Rdfa6m1v_rQ" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/Rdfa6m1v_rQ.jpg" alt="이 공간에서 이런 도면이 나오다니" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">이 공간에서 이런 도면이 나오다니</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ujI7KxGRmt8" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ujI7KxGRmt8.jpg" alt="단톡방 파서 매일 현장 공유하는 병원 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">단톡방 파서 매일 현장 공유하는 병원 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/et0u6jS5v24" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/et0u6jS5v24.jpg" alt="개원 준비 원장님이 사진 찍어가는 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">개원 준비 원장님이 사진 찍어가는 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/Ig3N-ClsW3I" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/Ig3N-ClsW3I.jpg" alt="들어서는 순간 넓어 보이게 만드는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">들어서는 순간 넓어 보이게 만드는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/tofuQPF3JKM" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/tofuQPF3JKM.jpg" alt="깐깐한 건물주도 칭찬하는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">깐깐한 건물주도 칭찬하는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/D9tCs8nttZc" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/D9tCs8nttZc.jpg" alt="내 일처럼 알아서 꼼꼼하게 해결하는 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">내 일처럼 알아서 꼼꼼하게 해결하는 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ymddqx3f3H0" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ymddqx3f3H0.jpg" alt="90년 이전 건물이 이렇게 바뀌었어요" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">90년 이전 건물이 이렇게 바뀌었어요</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/S8TIpLR6xNU" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/S8TIpLR6xNU.jpg" alt="동료 원장님들이 부러워하는 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">동료 원장님들이 부러워하는 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/BbTOuKkZmqk" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/BbTOuKkZmqk.jpg" alt="1년째 하자 0건의 비결" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">1년째 하자 0건의 비결</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ByGKuhGQ7jc" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ByGKuhGQ7jc.jpg" alt="5개 업체 중 견적이 가장 투명했던" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">5개 업체 중 견적이 가장 투명했던</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/TnCDmAx4twU" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/TnCDmAx4twU.jpg" alt="원장실과 치료실 동선까지 배려한 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">원장실과 치료실 동선까지 배려한 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/xiqSlpAsero" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/xiqSlpAsero.jpg" alt="작은 공간도 알차게 활용하는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">작은 공간도 알차게 활용하는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/1V-zPG0lZGg" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/1V-zPG0lZGg.jpg" alt="내 일처럼 진심을 다하는 한의원 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">내 일처럼 진심을 다하는 한의원 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/vmMc0-ygIYQ" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/vmMc0-ygIYQ.jpg" alt="타이트한 일정에도 믿고 맡길 수 있는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">타이트한 일정에도 믿고 맡길 수 있는 병원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/Rdfa6m1v_rQ" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/Rdfa6m1v_rQ.jpg" alt="이 공간에서 이런 도면이 나오다니" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">이 공간에서 이런 도면이 나오다니</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/ujI7KxGRmt8" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/ujI7KxGRmt8.jpg" alt="단톡방 파서 매일 현장 공유하는 병원 인테리어업체" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">단톡방 파서 매일 현장 공유하는 병원 인테리어업체</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/et0u6jS5v24" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/et0u6jS5v24.jpg" alt="개원 준비 원장님이 사진 찍어가는 한의원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">개원 준비 원장님이 사진 찍어가는 한의원 인테리어</span>
+</a>
+
+<a href="https://www.youtube.com/shorts/Ig3N-ClsW3I" class="scard" style="flex:none;width:200px;margin-right:16px;text-decoration:none;color:#F2F4F8;display:flex;flex-direction:column;gap:10px">
+<span style="position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid #1E2A48"><img src="/assets/Ig3N-ClsW3I.jpg" alt="들어서는 순간 넓어 보이게 만드는 병원 인테리어" style="width:100%;height:100%;object-fit:cover;display:block"></span>
+<span style="font-size:14px;font-weight:600;line-height:1.45;color:#C9D1E0">들어서는 순간 넓어 보이게 만드는 병원 인테리어</span>
+</a>
+
+</div>
+<div style="max-width:1200px;margin:48px auto 0;padding:0 32px">
+<p style="margin:0 0 18px;font-size:14px;color:#8792AA">함께한 병원</p>
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px">
+
+<div style="height:72px;border-radius:14px;border:1px solid #1E2A48;background:#0C1224;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:#C9D1E0">가좌고한의원</div>
+
+<div style="height:72px;border-radius:14px;border:1px solid #1E2A48;background:#0C1224;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:#C9D1E0">365경희사대한의원</div>
+
+<div style="height:72px;border-radius:14px;border:1px solid #1E2A48;background:#0C1224;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:#C9D1E0">이안한의원</div>
+
+<div style="height:72px;border-radius:14px;border:1px solid #1E2A48;background:#0C1224;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:#C9D1E0">운정중앙한의원</div>
+
+<div style="height:72px;border-radius:14px;border:1px solid #1E2A48;background:#0C1224;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:#C9D1E0">코어한의원</div>
+
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(135deg,#1D4ED8 0%,#2563EB 50%,#3B82F6 100%)">
+<div style="max-width:1200px;margin:0 auto;padding:110px 32px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 560px">
+<p style="margin:0 0 18px;font-size:42px;line-height:1.35;font-weight:800;letter-spacing:-0.02em;color:#FFFFFF">전문가의 목소리로<br>고객과 다시 이야기해보세요.</p>
+<p style="margin:0;font-size:20px;line-height:1.7;color:#DCE7FF">메디심플의 의사·약사 크리에이터와 함께라면, <strong style="color:#FFFFFF">신뢰가 결과로 돌아옵니다.</strong></p>
+</div>
+<a href="#inquiry" class="mag" style="text-decoration:none;background:#FFFFFF;color:#1D4ED8;font-weight:800;font-size:19px;padding:20px 36px;border-radius:999px">광고·제작 문의하기 →</a>
+</div>
+</section>
+
+<section id="inquiry" style="max-width:1200px;margin:0 auto;padding:140px 32px 160px">
+<div style="display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start">
+<div style="flex:1 1 320px;min-width:0">
+<p style="margin:0 0 16px;font-size:14px;font-weight:700;letter-spacing:0.22em;color:#7DB4FF">CONTACT</p>
+<h2 style="margin:0 0 20px;font-size:44px;line-height:1.25;font-weight:800">광고·제작 <span style="color:#7DB4FF">문의</span></h2>
+<p style="margin:0 0 32px;font-size:17px;line-height:1.75;color:#AEB8CC">품목과 일정을 남겨주시면 맞는 크리에이터 후보와 제작 일정을 [영업일 기준 1일] 안에 안내해 드립니다.</p>
+<p style="margin:0;font-size:15px;line-height:2;color:#C9D1E0">T. [전화번호]<br>E. [이메일 주소]</p>
+</div>
+<div style="flex:999 1 560px;min-width:0">
+<div data-done hidden>
+<div style="border:1px solid #1E2A48;border-radius:20px;padding:56px 40px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;background:#0C1224">
+<p style="margin:0;font-size:28px;font-weight:800">문의가 <span style="color:#7DB4FF">접수</span>되었습니다</p>
+<p style="margin:0;font-size:16px;color:#AEB8CC">담당자가 확인 후 연락드리겠습니다.</p>
+<button type="button" data-reset style="margin-top:10px;font:inherit;font-size:15px;background:transparent;color:#F2F4F8;border:1px solid #34405E;border-radius:999px;padding:12px 24px;cursor:pointer;min-height:44px">새 문의 작성</button>
+</div>
+</div>
+<div data-editing>
+<form style="display:flex;flex-direction:column;gap:28px">
+<fieldset style="border:0;margin:0;padding:0">
+<legend style="font-size:15px;font-weight:700;margin-bottom:12px;padding:0">문의 유형</legend>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+
+<button type="button" data-chip="광고 협업" aria-pressed="true" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:#2563EB;color:#FFFFFF;border:1px solid #2563EB;font-weight:700">광고 협업</button>
+
+<button type="button" data-chip="영상 제작 대행" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:transparent;color:#C9D1E0;border:1px solid #34405E">영상 제작 대행</button>
+
+<button type="button" data-chip="병원 마케팅" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:transparent;color:#C9D1E0;border:1px solid #34405E">병원 마케팅</button>
+
+<button type="button" data-chip="기타" aria-pressed="false" style="font:inherit;font-size:15px;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px;background:transparent;color:#C9D1E0;border:1px solid #34405E">기타</button>
+
+</div>
+</fieldset>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-company" style="font-size:15px">회사·브랜드명 *</label><input id="b-company" class="fld" type="text" placeholder="브랜드명 또는 병원명" name="b-company" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-person" style="font-size:15px">담당자 *</label><input id="b-person" class="fld" type="text" placeholder="이름 / 직함" name="b-person" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-phone" style="font-size:15px">연락처 *</label><input id="b-phone" class="fld" type="tel" placeholder="010-0000-0000" name="b-phone" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-email" style="font-size:15px">이메일 *</label><input id="b-email" class="fld" type="email" placeholder="name@company.com" name="b-email" required></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-cat" style="font-size:15px">품목</label><select id="b-cat" class="fld" name="b-cat"><option>화장품</option><option>건강기능식품</option><option>일반의약품</option><option>의료기기</option><option>병원·의원</option><option>기타</option></select></div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-budget" style="font-size:15px">예산 범위</label><select id="b-budget" class="fld" name="b-budget"><option>협의 필요</option><option>500만 원 미만</option><option>500만–1,000만 원</option><option>1,000만–3,000만 원</option><option>3,000만 원 이상</option></select></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px"><label for="b-msg" style="font-size:15px">문의 내용 *</label><textarea id="b-msg" class="fld" rows="5" placeholder="제품 소개, 캠페인 목표, 희망 전문 분야, 일정 등을 적어주세요." style="resize:vertical;line-height:1.6" name="b-msg" required></textarea></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><input id="b-agree" type="checkbox" style="width:22px;height:22px;margin:2px 0 0;flex:none" name="b-agree" required><label for="b-agree" style="font-size:14px;line-height:1.6;color:#C9D1E0">개인정보 수집·이용(이름, 연락처, 이메일 / 문의 회신 목적 / 상담 종료 후 1년)에 동의합니다.</label></div>
+<button type="submit" class="mag" style="align-self:flex-start;font:inherit;font-size:19px;font-weight:800;background:#2563EB;color:#FFFFFF;border:0;border-radius:999px;padding:18px 40px;cursor:pointer;min-height:56px">문의 보내기 →</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<div style="width:100%;font-family:'Pretendard',system-ui,sans-serif;color:#F2F4F8;padding:40px 0 0;box-sizing:border-box">
+
+<section style="padding:0 28px">
+<div style="max-width:1200px;margin:0 auto;padding:72px 64px;border-radius:40px;box-sizing:border-box;background:linear-gradient(135deg,#1D4ED8,#3B82F6);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;color:#FFFFFF">
+<p style="margin:0;font-size:38px;line-height:1.35;font-weight:800;letter-spacing:-0.02em">우리 제품도 <span style="color:#BFD7FF">의사·약사 릴스</span>로<br>소개하고 싶다면?</p>
+<a href="/brand#inquiry" class="fbtn" style="text-decoration:none;background:#FFFFFF;color:#1D4ED8;font-weight:800;font-size:18px;padding:20px 36px;border-radius:999px;box-shadow:0 10px 30px rgba(15,40,120,0.25)">광고 문의하기 <span class="arr">→</span></a>
+</div>
+</section>
+
+<footer style="max-width:1200px;margin:0 auto;padding:72px 28px 56px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-start;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.14)">
+<a href="/" aria-label="메디심플 처음으로" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F2F4F8">
+<svg width="44" height="44" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGFo1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHFo1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGFo1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHFo1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:22px;font-weight:800;letter-spacing:-0.02em;">메디심플</span><span style="font-size:11px;font-weight:600;letter-spacing:0.18em;color:#9AA6C0">MEDISIMFLE</span></span>
+</a>
+<nav aria-label="하단 메뉴" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;font-weight:600">
+<a href="/brand" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">광고주</a>
+<a href="/creator" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">크리에이터 지원</a>
+<a href="/instagram" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">인스타그램</a>
+<a href="/brand#inquiry" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">광고 문의</a>
+</nav>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:28px;font-size:13px;line-height:1.9;color:#9AA6C0">
+<p style="margin:0">메디심플 · 상호 공오삼 · 대표 유지혜 · 사업자등록번호 719-25-02333<br>서울특별시 성동구 연무장5길 18, 2층 201호 (성수동2가, 에이치디앤텍빌딩)</p>
+<p style="margin:0">E. <a href="mailto:contact@simfle.ai" style="color:inherit">contact@simfle.ai</a><br>© 2026 공오삼(메디심플). All rights reserved.</p>
+</div>
+</footer>
+
+</div>
+
+
+</div>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

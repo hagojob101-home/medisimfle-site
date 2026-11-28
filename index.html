@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메디심플 | 의사·약사 크리에이터 MCN</title>
+<meta name="description" content="의사·약사가 직접 출연하는 브랜드 콘텐츠. 광고 매칭부터 영상 제작까지 메디심플이 함께합니다.">
+<meta property="og:title" content="메디심플 | 의사·약사 크리에이터 MCN">
+<meta property="og:description" content="의사·약사가 직접 출연하는 브랜드 콘텐츠. 광고 매칭부터 영상 제작까지 메디심플이 함께합니다.">
+<meta property="og:image" content="/assets/hero1.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{margin:0;background:#000000;font-family:'Pretendard',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#FFFFFF}a:hover{color:#FFFFFF}
+.glass{background:rgba(40,34,30,0.42);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.28)}
+.snap{position:absolute;left:0;width:1px;height:1px;scroll-snap-align:start;pointer-events:none}
+.scene{position:sticky;top:0;height:100vh;min-height:560px;overflow:hidden;background:#000000}
+.stage{position:absolute;inset:0;overflow:hidden;transform-origin:50% 0%}
+.bgimg{position:absolute;inset:-5%;background-size:cover;background-position:center;transform:translate3d(var(--mx,0px),var(--my,0px),0);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.bg1{background-color:#2a221b;background-image:url('/assets/hero1.jpg')}
+.bg2{background-color:#2a221b;background-image:url('/assets/hero2.jpg')}
+@keyframes kb{from{scale:1.02}to{scale:1.1}}
+.kb{animation:kb 16s ease-in-out infinite alternate}
+.spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px circle at var(--cx,50%) var(--cy,50%),rgba(147,197,253,0.20),transparent 60%);mix-blend-mode:screen}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.in0{animation:fade 1.2s both}
+.in1{animation:up .9s .25s both cubic-bezier(.2,.7,.2,1)}
+.in2{animation:up .9s .5s both cubic-bezier(.2,.7,.2,1)}
+.in3{animation:up .9s .75s both cubic-bezier(.2,.7,.2,1)}
+.in4{animation:up .9s 1s both cubic-bezier(.2,.7,.2,1)}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+.nudge{animation:nudge 1.8s ease-in-out infinite}
+.cta{transition:transform .4s cubic-bezier(.2,.7,.2,1),background-color .3s,box-shadow .3s}
+.cta:hover{transform:translateY(-4px) scale(1.03);background-color:rgba(37,99,235,0.55);box-shadow:0 18px 40px rgba(37,99,235,0.35)}
+.cta .arr{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.cta:hover .arr{transform:translateX(8px)}
+.pill{transition:transform .3s,background-color .3s}
+.pill:hover{transform:translateX(-4px)}
+.pA{background-color:rgba(37,99,235,0.6);border-color:rgba(255,255,255,0.75)}
+.pB{color:rgba(255,255,255,0.8)}
+@supports (animation-timeline: view()){
+.root{timeline-scope:--s2,--ft}
+#creator{view-timeline-name:--s2}
+.ftw{view-timeline-name:--ft}
+@keyframes sink{to{transform:scale(0.9);filter:brightness(0.4);border-radius:40px}}
+#brand .stage{animation:sink linear both;animation-timeline:--s2;animation-range:entry 0% entry 100%}
+#creator .stage{animation:sink linear both;animation-timeline:--ft;animation-range:entry 0% entry 100%}
+@keyframes offA{to{background-color:rgba(40,34,30,0.42);border-color:rgba(255,255,255,0.28);color:rgba(255,255,255,0.8)}}
+@keyframes onB{to{background-color:rgba(37,99,235,0.6);border-color:rgba(255,255,255,0.75);color:#FFFFFF}}
+.pA{animation:offA linear both;animation-timeline:--s2;animation-range:entry 45% entry 70%}
+.pB{animation:onB linear both;animation-timeline:--s2;animation-range:entry 45% entry 70%}
+@keyframes grow{from{transform:scaleY(0.5)}to{transform:scaleY(1)}}
+.bar{transform-origin:50% 0;animation:grow linear both;animation-timeline:--s2;animation-range:entry 0% entry 100%}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.rise{animation:rise linear both;animation-timeline:--s2;animation-range:entry 50% entry 100%}
+@keyframes pull{from{opacity:0.3;transform:translateY(80px)}to{opacity:1;transform:none}}
+.pull{animation:pull linear both;animation-timeline:--ft;animation-range:entry 0% entry 80%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+@media (max-width:760px){.rail{display:none !important}.big{font-size:19px !important;padding:16px 22px !important}.ig{display:none !important}}
+
+
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2-variations'),url('/assets/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0}
+.fbtn{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.fbtn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 18px 40px rgba(15,40,120,0.35)}
+.fbtn .arr{display:inline-block;transition:transform .3s}
+.fbtn:hover .arr{transform:translateX(6px)}
+.flink{transition:color .25s}
+.flink:hover{color:#60A5FA !important}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+
+
+<div class="root" data-move="win" style="width:100%;position:relative;background:#000000">
+
+<div class="snap" style="top:0" aria-hidden="true"></div>
+<div class="snap" style="top:100vh" aria-hidden="true"></div>
+<div class="snap" style="top:200vh" aria-hidden="true"></div>
+
+<header class="in1" style="position:sticky;top:0;z-index:20;height:0">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:24px 32px">
+<a href="#top" aria-label="메디심플 홈" class="glass cta" style="display:flex;align-items:center;gap:8px;text-decoration:none;padding:6px 18px 6px 6px;border-radius:999px;border-color:rgba(255,255,255,0.16);box-shadow:0 10px 30px rgba(0,0,0,0.18)">
+<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGMa1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHMa1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGMa1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHMa1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:18px;font-weight:800;letter-spacing:-0.02em;color:#FFFFFF">메디심플</span><span style="font-size:10px;font-weight:600;letter-spacing:0.18em;color:rgba(255,255,255,0.8)">MEDISIMFLE</span></span>
+</a>
+<div style="display:flex;align-items:center;gap:14px">
+<a href="/instagram" class="glass cta ig" style="text-decoration:none;font-size:12px;letter-spacing:0.16em;padding:12px 18px;border-radius:999px;display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="#FFFFFF"></circle></svg>INSTAGRAM</a>
+<button type="button" class="glass cta" style="color:#FFFFFF;font:inherit;font-size:12px;letter-spacing:0.22em;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px">LANGUAGE <span style="color:#93C5FD">KO</span> ▾</button>
+</div>
+</div>
+</header>
+
+<div class="rail in2" style="position:sticky;top:0;z-index:15;height:0">
+<div style="position:absolute;right:32px;top:250px;display:flex;align-items:flex-start;gap:14px">
+<div style="display:flex;flex-direction:column;gap:10px;align-items:flex-end">
+<a href="#brand" class="glass pill pA" style="text-decoration:none;font-size:11px;letter-spacing:0.18em;padding:12px 20px;border-radius:999px">01 / BRAND</a>
+<a href="#creator" class="glass pill pB" style="text-decoration:none;font-size:11px;letter-spacing:0.18em;padding:12px 20px;border-radius:999px">02 / CREATOR</a>
+</div>
+<div style="width:2px;height:240px;background:rgba(255,255,255,0.18);border-radius:2px;overflow:hidden"><div class="bar" style="width:2px;height:240px;background:linear-gradient(#2563EB,#93C5FD)"></div></div>
+</div>
+</div>
+
+<section id="brand" class="scene">
+<div class="stage">
+<div class="bgimg bg1 kb"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.18) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,0.5) 100%)"></div>
+<div class="spot"></div>
+<div style="position:absolute;left:40px;right:40px;bottom:64px;display:flex;flex-direction:column;align-items:flex-start;gap:14px">
+<p class="in3" style="margin:0 0 18px"><span class="glass nudge" style="display:inline-block;color:#FFFFFF;font-size:13px;padding:10px 18px;border-radius:999px">스크롤해 다음 경로 보기 ↓</span></p>
+<p class="in3" style="margin:0;color:#FFFFFF;font-size:12px;letter-spacing:0.2em;text-shadow:0 1px 8px rgba(0,0,0,0.4)">01 / BRAND</p>
+<a href="/brand" class="glass cta big in4" style="text-decoration:none;display:inline-flex;align-items:center;gap:14px;color:#FFFFFF;font-size:26px;font-weight:700;padding:20px 30px;border-radius:999px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"></path></svg>
+의사·약사 크리에이터를 찾는다면?
+<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+</div>
+</section>
+
+<section id="creator" class="scene" style="box-shadow:0 -30px 60px rgba(0,0,0,0.45)">
+<div class="stage">
+<div class="bgimg bg2 kb"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.15) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,0.5) 100%)"></div>
+<div class="spot"></div>
+<div class="rise" style="position:absolute;left:40px;right:40px;bottom:64px;display:flex;flex-direction:column;align-items:flex-end;gap:14px">
+<p style="margin:0;color:#FFFFFF;font-size:12px;letter-spacing:0.2em;text-shadow:0 1px 8px rgba(0,0,0,0.4)">02 / CREATOR</p>
+<a href="/creator" class="glass cta big" style="text-decoration:none;display:inline-flex;align-items:center;gap:14px;color:#FFFFFF;font-size:26px;font-weight:700;padding:20px 30px;border-radius:999px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"></path></svg>
+소속 크리에이터를 고민한다면?
+<svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+</div>
+</section>
+
+<div class="ftw" style="position:relative;z-index:30;min-height:100vh;background:#0A0A0A;display:flex;flex-direction:column;justify-content:center;border-radius:40px 40px 0 0;box-shadow:0 -40px 80px rgba(0,0,0,0.5)">
+<div class="pull">
+
+
+<div style="width:100%;font-family:'Pretendard',system-ui,sans-serif;color:#F2F4F8;padding:40px 0 0;box-sizing:border-box">
+
+<section style="padding:0 28px">
+<div style="max-width:1200px;margin:0 auto;padding:72px 64px;border-radius:40px;box-sizing:border-box;background:linear-gradient(135deg,#1D4ED8,#3B82F6);display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;color:#FFFFFF">
+<p style="margin:0;font-size:38px;line-height:1.35;font-weight:800;letter-spacing:-0.02em">우리 제품도 <span style="color:#BFD7FF">의사·약사 릴스</span>로<br>소개하고 싶다면?</p>
+<a href="/brand#inquiry" class="fbtn" style="text-decoration:none;background:#FFFFFF;color:#1D4ED8;font-weight:800;font-size:18px;padding:20px 36px;border-radius:999px;box-shadow:0 10px 30px rgba(15,40,120,0.25)">광고 문의하기 <span class="arr">→</span></a>
+</div>
+</section>
+
+<footer style="max-width:1200px;margin:0 auto;padding:72px 28px 56px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-start;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.14)">
+<a href="/" aria-label="메디심플 처음으로" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F2F4F8">
+<svg width="44" height="44" viewBox="0 0 40 40" aria-hidden="true"><defs><lineargradient id="mpGFo1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"></stop><stop offset="0.5" stop-color="#3B82F6"></stop><stop offset="1" stop-color="#1E3A8A"></stop></lineargradient><lineargradient id="mpHFo1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></lineargradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#mpGFo1)"></rect><path d="M3 14C3 7 7 3 13 3h14c6 0 10 4 10 10-7 4-24 6-34 5z" fill="url(#mpHFo1)"></path><path d="M20 12v17M11.5 20.5h17" stroke="#0B2A6B" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"></path><path d="M20 11v17M11.5 19.5h17" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path></svg>
+<span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:22px;font-weight:800;letter-spacing:-0.02em;">메디심플</span><span style="font-size:11px;font-weight:600;letter-spacing:0.18em;color:#9AA6C0">MEDISIMFLE</span></span>
+</a>
+<nav aria-label="하단 메뉴" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;font-weight:600">
+<a href="/brand" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">광고주</a>
+<a href="/creator" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">크리에이터 지원</a>
+<a href="/instagram" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">인스타그램</a>
+<a href="/brand#inquiry" class="flink" style="text-decoration:none;color:#F2F4F8;padding:10px 0">광고 문의</a>
+</nav>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:28px;font-size:13px;line-height:1.9;color:#9AA6C0">
+<p style="margin:0">메디심플 · 상호 공오삼 · 대표 유지혜 · 사업자등록번호 719-25-02333<br>서울특별시 성동구 연무장5길 18, 2층 201호 (성수동2가, 에이치디앤텍빌딩)</p>
+<p style="margin:0">E. <a href="mailto:contact@simfle.ai" style="color:inherit">contact@simfle.ai</a><br>© 2026 공오삼(메디심플). All rights reserved.</p>
+</div>
+</footer>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
